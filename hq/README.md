@@ -24,7 +24,7 @@ Treat all statuses, tasks, activity rows, and counts as a historical snapshot. D
 ## Sanitization applied for this import
 - Mail Room Chief task string: payment due notice with card brand and dollar amount **redacted**.
 - No passwords, tokens, account numbers, mortgage details, email addresses, phone numbers, or private memory were included.
-- Agent chat UUIDs remain as operational deep-link ids (not credentials).
+- Agent chat ids and the local workspace path were removed. Every agent's `chat` value is `null`, so the snapshot shows no "Open chat" links.
 
 ## How to use
 - Review diffs in PRs; do not paste secrets into this file.
